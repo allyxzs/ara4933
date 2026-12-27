@@ -1,0 +1,33 @@
+{
+ "n": 4933,
+ "name": "Industrial Design Guide",
+ "function": "Interactive industrial design guide with educational guidance, myths and truths and FAQs",
+ "palette": "#64dfdf",
+ "layout": "shelf",
+ "port": 49330,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (industrial objects)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"18\" fill=\"none\" stroke=\"#64dfdf\" stroke-width=\"6\"/><path d=\"M60 20 v16 M60 84 v16 M20 60 h16 M84 60 h16 M32 32 l11 11 M77 77 l11 11 M88 32 L77 43 M43 77 L32 88\" stroke=\"#64dfdf\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
